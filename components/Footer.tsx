@@ -26,7 +26,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <h3 className="text-2xl font-bold text-white">
-              DevSnippets
+             DevShelf
             </h3>
 
             <p className="mt-4 text-pink-100/70">

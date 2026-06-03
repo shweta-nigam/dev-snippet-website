@@ -13,7 +13,7 @@ export default function Navbar() {
           className="flex items-center gap-2 text-xl font-bold transition hover:opacity-90"
         >
           <Code2 size={28} />
-          <span>Dev Snippets</span>
+          <span>DevShelf</span>
         </Link>
 
         {/* Navigation Links */}
